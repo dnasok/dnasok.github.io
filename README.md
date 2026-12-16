@@ -1,6 +1,6 @@
 # Lum Ko Sand — Portfolio Website
 
-This repository contains the live portfolio site for Lum Ko Sand, a game developer and software engineer. It is a React single-page application designed to present education, work experience, featured game projects, achievements, and contact information in a polished portfolio format.
+This repository contains the live portfolio site for Lum Ko Sand, a software engineer with a game development background. It is a React single-page application presenting technical skills, education, work experience, featured software and game projects, achievements, and contact information.
 
 Live site: https://dnasok.github.io/
 
@@ -11,7 +11,7 @@ The app is built with React 16 and Create React App, styled with SCSS, and deplo
 The current project includes:
 
 - Responsive portfolio sections for greeting, skills, education, work experience, featured projects, and achievements
-- Per-project detail pages for featured games using route-based detail views
+- Per-project detail pages for featured software and game projects using route-based detail views
 - Dark/light theme support with local persistence
 - Splash screen and motion-enhanced UI sections
 - Optional GitHub profile / pinned repositories and Medium blog fetches during build time
@@ -33,10 +33,12 @@ The portfolio content is centralized in `src/portfolio.js` and includes:
 - `greeting` and `socialMediaLinks`
 - `skillsSection` and `techStack`
 - `educationInfo`, `workExperiences`, and `achievementSection`
-- `bigProjects` containing featured game entries and project detail data
+- `bigProjects` containing featured software and game entries (including WildSight) and project detail data
 - `contactInfo`, `resumeSection`, and `isHireable`
 
 This file is the primary customization point for personal info, project copy, technology tags, screenshots, and external links.
+
+Search-engine and social-sharing metadata is set in `public/index.html`. Its Open Graph and Twitter image currently use the existing `public/android-chrome-384x384.png` brand mark.
 
 ## Repository structure
 
