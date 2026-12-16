@@ -10,7 +10,7 @@ import personalLogo from "./assets/images/personal_logo.png";
 const splashScreen = {
   enabled: true, // set false to disable splash screen
   animation: personalLogo,
-  duration: 2000 // Set animation duration as per your animation
+  duration: 1000 // Set animation duration as per your animation
 };
 
 // Summary And Greeting Section
@@ -23,7 +23,7 @@ const greeting = {
   username: "Lum Ko Sand",
   title: "Hi everyone, I'm Ko Sand!",
   subTitle: emoji(
-    "Software Engineer and Game Developer focused on gameplay systems, custom engines, and shipping complete games using C++ and C#."
+    "Software Engineer building data and backend tooling in Python, SQL, Spark and Scala, with a game development background: custom C++ engines, technical lead of teams of 8 and 15, and games shipped on Steam and Google Play."
   ),
   resumeLink:
     "https://docs.google.com/document/d/1ezuVR4UCiUI4oDO93Bm3sBrIs_WNIDXzsd7WPcfeM3U/edit?usp=sharing", // Set to empty to hide the button
@@ -45,31 +45,33 @@ const socialMediaLinks = {
 
 const skillsSection = {
   title: "What I Do",
-  subTitle: "GAME DEVELOPER WITH STRONG SYSTEMS & ENGINEERING FOUNDATIONS",
+  subTitle: "SOFTWARE ENGINEER WITH STRONG SYSTEMS & GAME DEVELOPMENT FOUNDATIONS",
   skills: [
-    emoji("🎮 Design and build gameplay systems, physics, and engine architecture using C++ and C#"),
-    emoji("🕹️ Ship complete games independently — from concept to publishing on Steam and Google Play"),
-    emoji("⚙️ Lead technical development on team projects: custom engines, ECS, collision, UI systems"),
-    emoji("🤖 Build and maintain automated test suites and CI/CD pipelines in software engineering roles"),
-    emoji("🥽 Develop immersive AR/VR and interactive media experiences in Unity"),
-    emoji("🤝 Collaborate across engineering, design, and art disciplines in agile team environments")
+    emoji("🛠️ Build data engineering and backend tooling in Python, SQL, Spark and Scala that turn manual processes into automated, reliable pipelines"),
+    emoji("🤖 Automate testing, CI/CD and developer workflows to cut manual effort and speed up delivery"),
+    emoji("⚙️ Design gameplay systems, physics and engine architecture in C++ and C#, including custom 2D and 3D engines"),
+    emoji("👥 Lead multidisciplinary teams of 8 to 15 as technical lead, from architecture to code reviews"),
+    emoji("🕹️ Ship complete games independently, from concept to publishing on Steam and Google Play"),
+    emoji("⚡ Prototype AI-powered apps quickly in hackathons using Amazon Bedrock and Google AI Studio")
   ],
 
   /* Make Sure to include correct Font Awesome Classname to view your icon https://fontawesome.com/icons?d=gallery */
 
   softwareSkills: [
+    { skillName: "Python", fontAwesomeClassname: "fab fa-python" },
+    { skillName: "SQL", fontAwesomeClassname: "fas fa-database" },
+    { skillName: "Scala", fontAwesomeClassname: "fas fa-code" },
+    { skillName: "Apache Spark", fontAwesomeClassname: "fas fa-bolt" },
+    { skillName: "Hadoop", fontAwesomeClassname: "fas fa-server" },
     { skillName: "C++", fontAwesomeClassname: "fas fa-code" },
     { skillName: "C#", fontAwesomeClassname: "fas fa-code" },
-    { skillName: "Python", fontAwesomeClassname: "fab fa-python" },
+    { skillName: "TypeScript / React", fontAwesomeClassname: "fab fa-react" },
+    { skillName: "Node.js", fontAwesomeClassname: "fab fa-node-js" },
+    { skillName: "Git / GitHub", fontAwesomeClassname: "fab fa-git-alt" },
+    { skillName: "Jenkins / CI-CD", fontAwesomeClassname: "fas fa-cogs" },
+    { skillName: "AWS", fontAwesomeClassname: "fab fa-aws" },
     { skillName: "Unity", fontAwesomeClassname: "fab fa-unity" },
-    { skillName: "Unreal Engine", fontAwesomeClassname: "fas fa-gamepad" },
-    { skillName: "Git", fontAwesomeClassname: "fab fa-git-alt" },
-    { skillName: "GitHub", fontAwesomeClassname: "fab fa-github" },
-    { skillName: "Jenkins / CI", fontAwesomeClassname: "fas fa-cogs" },
-    { skillName: "AR / VR", fontAwesomeClassname: "fas fa-vr-cardboard" },
-    { skillName: "Jira", fontAwesomeClassname: "fab fa-jira" },
-    { skillName: "Figma", fontAwesomeClassname: "fab fa-figma" },
-    { skillName: "AWS", fontAwesomeClassname: "fab fa-aws" }
+    { skillName: "AR / VR", fontAwesomeClassname: "fas fa-vr-cardboard" }
   ],
   display: true // Set false to hide this section, defaults to true
 };
@@ -84,7 +86,8 @@ const educationInfo = {
       logo: require("./assets/images/education/sit_logo.png"),
       subHeader: "Bachelor of Science with Honours in Computer Science in Interactive Media and Game Development",
       duration: "August 2023 - April 2027",
-      // desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit",
+      // duration: "28 August 2023 - 9 April 2027",
+      desc: "Final-year capstone at DBS Bank on data ingestion and quality engineering. Technical lead of two custom-engine game projects, Ukemochi and Machina.",
       // descBullets: [
       //   "Lorem ipsum dolor sit amet, consectetur adipiscing elit",
       //   "Lorem ipsum dolor sit amet, consectetur adipiscing elit"
@@ -118,14 +121,14 @@ const educationInfo = {
 // Your top 3 proficient stacks/tech experience
 
 const techStack = {
-  viewSkillBars: true, //Set it to true to show Proficiency Section
+  viewSkillBars: false, //Set it to true to show Proficiency Section
   experience: [
-    { Stack: "Gameplay & Engine Programming", progressPercentage: "85%" },
-    { Stack: "Unity Development", progressPercentage: "90%" },
-    { Stack: "C++ / C#", progressPercentage: "85%" },
+    { Stack: "Data Engineering (Spark / Scala / SQL)", progressPercentage: "70%" },
     { Stack: "Python / Test Automation", progressPercentage: "75%" },
-    { Stack: "CI/CD & DevOps Tooling", progressPercentage: "65%" },
-    { Stack: "AR / VR Development", progressPercentage: "70%" }
+    { Stack: "Gameplay & Engine Programming", progressPercentage: "85%" },
+    { Stack: "C++ / C#", progressPercentage: "85%" },
+    { Stack: "Unity Development", progressPercentage: "90%" },
+    { Stack: "CI/CD & DevOps Tooling", progressPercentage: "65%" }
   ],
   displayCodersrank: false // Set true to display codersrank badges section need to changes your username in src/containers/skillProgress/skillProgress.js:17:62, defaults to false
 };
@@ -140,11 +143,11 @@ const workExperiences = {
       company: "DBS Bank",
       companylogo: require("./assets/images/experiences/dbs_logo.jpg"),
       date: "May 2026 – Present",
-      desc: "Building and maintaining automated test suites at DBS Bank to improve QA efficiency and coverage across product features.",
+      desc: "Building a distributed data ingestion platform and internal testing tools for regulatory data workflows, replacing manual, error-prone processes with automated, auditable pipelines.",
       descBullets: [
-        "Design, develop, and implement automated test cases for new and existing features using chosen automation tools and frameworks.",
-        "Review current manual test cases to identify automation opportunities, increasing efficiency and coverage.",
-        "Execute automated tests, analyze results, and report defects with clear, reproducible steps."
+        "Building a batch ingestion platform (Apache Spark, Scala, Hadoop) that consolidates dozens of data sources, completing in a fraction of the previous time what used to take a full working day of manual preparation.",
+        "Designed a modular architecture with quarantine routing, automated reconciliation so no record is silently dropped, exact decimal handling for financial figures, 100+ automated tests and CI/CD deployment.",
+        "Built a web-based testing platform (Python, SparkSQL, MariaDB) that cut each test run from 5 to 10 minutes to under 2 for a 3-engineer team, then handed it over for production maintenance."
       ]
     },
     {
@@ -152,11 +155,11 @@ const workExperiences = {
       company: "Dnasok Games",
       companylogo: require("./assets/images/experiences/dnasokgames_logo.jpg"),
       date: "October 2021 – March 2026",
-      desc: "Making indie games during free time!",
+      desc: "Solo indie studio: designing, building, publishing and maintaining games end to end in Unity.",
       descBullets: [
-        "Independently designed and developed indie games using Unity (C#), including Tiny Arcade Racers, available on Steam and Google Play Store.",
-        "Managed all aspects of game development from concept, programming, design, testing, to publishing.",
-        "Built strong problem-solving and diagnostic skills through self-driven end-to-end development."
+        "Shipped Tiny Arcade Racers on Steam (2022) and Google Play (2026) with 200+ copies sold and 100K+ store page visits, and published Orion Chasers on Google Play.",
+        "Owned the full lifecycle alone: gameplay systems, AI opponents, UI/UX, testing, store setup, releases and post-launch updates.",
+        "Optimised performance and controls for both PC and Android."
       ]
     },
     {
@@ -210,7 +213,7 @@ const openSource = {
 
 const bigProjects = {
   title: "Featured Projects",
-  subtitle: "PERSONAL, ACADEMIC, AND PROFESSIONAL GAME PROJECTS",
+  subtitle: "GAME AND SOFTWARE PROJECTS: PERSONAL, ACADEMIC, AND HACKATHON",
   projects: [
     {
       slug: "machina",
@@ -273,7 +276,7 @@ const bigProjects = {
         duration: "Sep 2024 – Apr 2025",
         role: "Technical Lead",
         overview:
-          "Step into the paws of Mochi, a fearless fox chef on a wild culinary adventure! In this fast-paced 2D action game, slash through corrupted foes, snatch up lost souls, and unravel deliciously dark secrets. Brave treacherous dungeons, dodge handcrafted hazards, and cook up a plan to save a starving world by tracking down the leftovers of a long-lost deity. Built entirely on a custom C++ engine developed from the ground up by the team. Featured in the DigiPen Game Gallery and selected as part of the SG60 Games showcase.",
+          "Step into the paws of Mochi, a fearless fox chef on a wild culinary adventure! In this fast-paced 2D action game, slash through corrupted foes, snatch up lost souls, and unravel deliciously dark secrets. Brave treacherous dungeons, dodge handcrafted hazards, and cook up a plan to save a starving world by tracking down the leftovers of a long-lost deity. Built entirely on a custom C++ engine developed from the ground up by the team. Featured in the DigiPen Game Gallery, selected for the SGGA SG60 Games showcase and displayed at Singapore Comic Con 2025.",
         contributions: [
           "Led an 8-member multidisciplinary team as Technical Lead, overseeing architecture and engine development",
           "Designed and built a custom C++ game engine from the ground up to support scalable gameplay systems",
@@ -328,7 +331,7 @@ const bigProjects = {
         overview:
           "Tiny Arcade Racers is a top-down 2.5D arcade racing game. Players can compete against AI drivers in the World Tour, race for their best time in Time Trial, or customise their vehicle colours in the in-game garage. Developed and published independently under Dnasok Games for both Windows and Android.",
         contributions: [
-          "Developed and published Tiny Arcade Racers as a commercial indie project available on Steam and Google Play Store",
+          "Developed and published Tiny Arcade Racers as a commercial indie project: released on Steam in May 2022 with 200+ copies sold and 100K+ store page visits, and on Google Play in 2026",
           "Designed and programmed all core gameplay mechanics: racing AI, lap tracking, vehicle physics, and World Tour mode",
           "Built Time Trial mode with ghost car recording and playback for competitive time chasing",
           "Implemented the in-game garage system for vehicle colour customisation",
@@ -441,6 +444,39 @@ const bigProjects = {
       footerLink: [
         { name: "Demo Showcase", url: "https://youtu.be/4CqQBswnpzw" }
       ]
+    },
+    {
+      slug: "wildsight",
+      image: require("./assets/images/projects/wildsight/wildsight_logo.png"),
+      projectName: "WildSight",
+      projectDesc: "Voice-first companion app for low-vision zoo visitors: point the camera at an animal, ask a question by voice and hear a grounded answer. 1st place at the NexGen Tech Talent Day Hackathon.",
+      detail: {
+        tagline: "Point. Ask. Listen.",
+        genre: "Accessibility / AI Mobile App",
+        engine: "React Native (Expo) + Node.js / Express",
+        platform: "Mobile (iOS / Android)",
+        team: "4-Person Hackathon Team (formed on the day)",
+        duration: "Jul 2026 (90-minute hackathon, extended MVP)",
+        role: "Developer",
+        overview:
+          "Built for the Mandai Wildlife Group challenge at the NexGen Tech Talent Day Hackathon (IMDA, NTUC e2i, AWS). A visitor holds one button while asking a question about the animal in front of the camera, and the app answers aloud using Amazon Bedrock image reasoning and speech transcription, grounded on approved animal facts. Includes an honest offline demo mode, input validation and upload limits.",
+        contributions: [
+          "Built the end-to-end flow: camera capture, voice recording, upload, transcription, image analysis and spoken response",
+          "Grounded answers on approved facts with a strict safety prompt and response-length guard",
+          "Added accessibility features: haptic feedback, spoken status cues and screen-reader support",
+          "Wrote unit and API-boundary tests and security notes for uploads and privacy"
+        ],
+        techStack: ["TypeScript", "React Native", "Expo", "Node.js", "Express", "Amazon Bedrock", "AWS"],
+        videos: [],
+        screenshots: [
+          require("./assets/images/projects/wildsight/wildsight_screenshot1.png"),
+          require("./assets/images/projects/wildsight/wildsight_screenshot2.png"),
+          require("./assets/images/projects/wildsight/wildsight_screenshot3.png"),
+          require("./assets/images/projects/wildsight/wildsight_screenshot4.png")
+        ],
+        links: [{ name: "GitHub Repository", url: "https://github.com/dnasok/WildSight" }]
+      },
+      footerLink: [{ name: "GitHub Repository", url: "https://github.com/dnasok/WildSight" }]
     }
   ],
   display: true // Set false to hide this section, defaults to true
@@ -463,6 +499,18 @@ const achievementSection = {
         {
           name: "Show Credential",
           url: "https://learn.mongodb.com/c/zspcJ8P2SvaSwhLPFPyMQg"
+        }
+      ]
+    },
+    {
+      title: "Google Data Analytics Professional Certificate",
+      subtitle: "Google · Issued Sept 2026",
+      image: require("./assets/images/achievements/google_logo.png"),
+      imageAlt: "Google Logo",
+      footerLink: [
+        {
+          name: "Show Credential",
+          url: "https://www.coursera.org/account/accomplishments/specialization/ER9JZZ5FBU2Z"
         }
       ]
     },
@@ -510,6 +558,13 @@ const achievementSection = {
       ]
     },
     {
+      title: "Distinction in Business for Digital Media Industry and Principles of Game Design",
+      subtitle: "Nanyang Polytechnic · March 2021 & September 2018",
+      image: require("./assets/images/education/nyp_logo.jpg"),
+      imageAlt: "Nanyang Polytechnic Logo",
+      footerLink: []
+    },
+    {
       title: "Unity Certified Associate: Game Developer",
       subtitle: "Unity · Issued Mar 2021 · Expired Mar 2024",
       image: require("./assets/images/achievements/unity-certified-associate-game-developer.png"),
@@ -520,13 +575,6 @@ const achievementSection = {
           url: "https://www.youracclaim.com/badges/e4a4c880-6362-457a-ad51-63d348871792?source=linked_in_profile"
         }
       ]
-    },
-    {
-      title: "Distinction in Business for Digital Media Industry and Principles of Game Design",
-      subtitle: "Nanyang Polytechnic · March 2021 & September 2018",
-      image: require("./assets/images/education/nyp_logo.jpg"),
-      imageAlt: "Nanyang Polytechnic Logo",
-      footerLink: []
     }
   ],
   display: true // Set false to hide this section, defaults to true
@@ -598,7 +646,7 @@ const twitterDetails = {
   display: false // Set true to display this section, defaults to false
 };
 
-const isHireable = false; // Set false if you are not looking for a job. Also isHireable will be display as Open for opportunities: Yes/No in the GitHub footer
+const isHireable = true; // Set false if you are not looking for a job. Also isHireable will be display as Open for opportunities: Yes/No in the GitHub footer
 
 export {
   illustration,
