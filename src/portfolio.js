@@ -228,10 +228,10 @@ const bigProjects = {
         engine: "Unity 6 (URP)",
         platform: "Web (WebGL) · Windows",
         team: "3-Person Game Jam Team (1 Programmer, 1 Artist, 1 Audio Designer)",
-        duration: "Oct 2026 – Nov 2026",
+        duration: "October 2026 – November 2026",
         role: "Sole Programmer",
         overview:
-          "A marine scientist follows her mentor's unfinished recording to a reef that has gone silent. Ancient shell totems each hold one note of a forgotten song. Players fire three kinds of notes at the totems, play the restored melody back at a beacon and watch colour and life return across three levels and a finale. Notes stick where they land until recalled, and ammo equals the number of totems, so the puzzle is deciding where to place and reuse each note. Made in the two-week thatgamejam #02 (24 Oct to 8 Nov 2026), which had 500+ entries. It was my first time designing a sound-based puzzle mechanic and my first time using Unity MCP. Code was AI-assisted using Kiro with a Unity MCP integration and a spec-driven workflow; story, art, audio and music are team-made or licensed, and this is disclosed on the game page.",
+          "A marine scientist follows her mentor's unfinished recording to a reef that has gone silent. Ancient shell totems each hold one note of a forgotten song. Players fire three kinds of notes at the totems, play the restored melody back at a beacon and watch colour and life return across three levels and a finale. Notes stick where they land until recalled, and ammo equals the number of totems, so the puzzle is deciding where to place and reuse each note. Made in the two-week thatgamejam #02 (24 October to 8 November 2026), which had 500+ entries. It was my first time designing a sound-based puzzle mechanic and my first time using Unity MCP. Code was AI-assisted using Kiro with a Unity MCP integration and a spec-driven workflow; story, art, audio and music are team-made or licensed, and this is disclosed on the game page.",
         contributions: [
           "Designed and programmed the sound-based puzzle mechanic through many experimental iterations: note types, sticky and recallable notes, melody evaluation, beacons and melody doors",
           "Designed and balanced the puzzle mechanics and levels, using Unity MCP to speed up implementation and the integration of art and audio so more time went into design than plumbing",
@@ -266,6 +266,39 @@ const bigProjects = {
       ]
     },
     {
+      slug: "wildsight",
+      image: require("./assets/images/projects/wildsight/wildsight_logo.png"),
+      projectName: "WildSight",
+      projectDesc: "Voice-first companion app for low-vision zoo visitors: point the camera at an animal, ask a question by voice and hear a grounded answer. 1st place at the NexGen Tech Talent Day Hackathon.",
+      detail: {
+        tagline: "Point. Ask. Listen.",
+        genre: "Accessibility / AI Mobile App",
+        engine: "React Native (Expo) + Node.js / Express",
+        platform: "Mobile (iOS / Android)",
+        team: "4-Person Hackathon Team (formed on the day)",
+        duration: "July 2026 (90-minute hackathon, extended MVP)",
+        role: "Developer",
+        overview:
+          "Built for the Mandai Wildlife Group challenge at the NexGen Tech Talent Day Hackathon (IMDA, NTUC e2i, AWS). A visitor holds one button while asking a question about the animal in front of the camera, and the app answers aloud using Amazon Bedrock image reasoning and speech transcription, grounded on approved animal facts. Includes an honest offline demo mode, input validation and upload limits.",
+        contributions: [
+          "Built the end-to-end flow: camera capture, voice recording, upload, transcription, image analysis and spoken response",
+          "Grounded answers on approved facts with a strict safety prompt and response-length guard",
+          "Added accessibility features: haptic feedback, spoken status cues and screen-reader support",
+          "Wrote unit and API-boundary tests and security notes for uploads and privacy"
+        ],
+        techStack: ["TypeScript", "React Native", "Expo", "Node.js", "Express", "Amazon Bedrock", "AWS"],
+        videos: [],
+        screenshots: [
+          require("./assets/images/projects/wildsight/wildsight_screenshot1.png"),
+          require("./assets/images/projects/wildsight/wildsight_screenshot2.png"),
+          require("./assets/images/projects/wildsight/wildsight_screenshot3.png"),
+          require("./assets/images/projects/wildsight/wildsight_screenshot4.png")
+        ],
+        links: [{ name: "GitHub Repository", url: "https://github.com/dnasok/WildSight" }]
+      },
+      footerLink: [{ name: "GitHub Repository", url: "https://github.com/dnasok/WildSight" }]
+    },
+    {
       slug: "machina",
       image: require("./assets/images/projects/machina/machina_logo.png"),
       projectName: "Machina",
@@ -276,7 +309,7 @@ const bigProjects = {
         engine: "Ermine Engine (Custom C++ Engine by Ermine Works)",
         platform: "PC",
         team: "15-Person Multidisciplinary Academic Team (9 Programmers, 3 Designers, 3 Artists)",
-        duration: "Sep 2025 – Apr 2026",
+        duration: "September 2025 – April 2026",
         role: "Technical Lead",
         overview:
           "Machina is a first-person steampunk puzzle-platformer set in an experimental facility, where players sacrifice their own life essence to power a weapon that enables teleportation, blinding light, and enemy manipulation in order to escape. Built on the Ermine Engine — a custom C++ game engine developed by DigiPen students featuring ECS architecture, PBR rendering, Jolt physics, C# scripting, a real-time ImGui editor, and a full asset pipeline. As Tech Lead of a 15-member multidisciplinary team spanning programmers, designers, and artists, I was responsible for both technical direction and hands-on development, ensuring the project remained stable, scalable, and production-ready throughout.",
@@ -323,7 +356,7 @@ const bigProjects = {
         engine: "CR Engine (Custom C++ Engine by Cozy Raccoons)",
         platform: "PC",
         team: "8-Person Multidisciplinary Academic Team (6 Programmers, 2 Artists)",
-        duration: "Sep 2024 – Apr 2025",
+        duration: "September 2024 – April 2025",
         role: "Technical Lead",
         overview:
           "Step into the paws of Mochi, a fearless fox chef on a wild culinary adventure! In this fast-paced 2D action game, slash through corrupted foes, snatch up lost souls, and unravel deliciously dark secrets. Brave treacherous dungeons, dodge handcrafted hazards, and cook up a plan to save a starving world by tracking down the leftovers of a long-lost deity. Built entirely on a custom C++ engine developed from the ground up by the team. Featured in the DigiPen Game Gallery, selected for the SGGA SG60 Games showcase and displayed at Singapore Comic Con 2025.",
@@ -366,6 +399,50 @@ const bigProjects = {
       ]
     },
     {
+      slug: "orion-chasers",
+      image: require("./assets/images/projects/orion-chasers/OC_logo.png"),
+      projectName: "Orion Chasers",
+      projectDesc: "Space-themed endless runner where players guide Orion the Astronaut through a sci-fi environment, collecting gems and dodging obstacles for the highest score. Published on Google Play.",
+      detail: {
+        tagline: "Run further. Collect more. Beat your score.",
+        genre: "Endless Runner",
+        engine: "Unity",
+        platform: "Android (Google Play)",
+        team: "Solo / Indie",
+        duration: "June 2022 – September 2022",
+        role: "Solo Developer",
+        overview:
+          "Orion Chasers is a space-themed endless runner developed and published independently by Dnasok Games. Play as Orion the Astronaut exploring a sci-fi horizon — run as far as possible, collect rare gems across 8 handcrafted layouts, and dodge deadly obstacles to achieve the highest score. Released on Google Play Store for Android on September 11, 2022.",
+        contributions: [
+          "Designed and built the full endless runner loop: 8 distinct layouts each with unique collectables and obstacles, managed by a Layout Manager and Game Flow Manager",
+          "Implemented dual input support via an Input Manager handling both standalone and mobile touch controls",
+          "Built the Player Controller and Camera Manager with smooth movement and responsive feel for mobile",
+          "Integrated player animations and a curved world shader for the signature arc-horizon visual effect",
+          "Developed all game menus: Main Menu, Game, Pause/Options, Results, and Credits panels",
+          "Implemented a Save & Load system for persistent high scores and an Audio Manager for music and SFX",
+          "Integrated Google AdMob interstitial ads and handled the full Google Play publishing pipeline"
+        ],
+        techStack: ["C#", "Unity", "Google AdMob", "Google Play SDK", "Git"],
+        videos: [
+          { label: "Game Trailer", youtubeId: "QQ5hHTTyYzQ" }
+        ],
+        screenshots: [
+          require("./assets/images/projects/orion-chasers/OC_start.png"),
+          require("./assets/images/projects/orion-chasers/OC_screenshot1.png"),
+          require("./assets/images/projects/orion-chasers/OC_screenshot2.png"),
+          require("./assets/images/projects/orion-chasers/OC_screenshot3.png")
+        ],
+        links: [
+          { name: "Game Trailer", url: "https://youtu.be/QQ5hHTTyYzQ" },
+          { name: "Google Play", url: "https://play.google.com/store/apps/details?id=com.DnasokGames.OrionChasers" }
+        ]
+      },
+      footerLink: [
+        { name: "Game Trailer", url: "https://youtu.be/QQ5hHTTyYzQ" },
+        { name: "Google Play", url: "https://play.google.com/store/apps/details?id=com.DnasokGames.OrionChasers" }
+      ]
+    },
+    {
       slug: "tiny-arcade-racers",
       image: require("./assets/images/projects/tiny-arcade-racers/TAR_logo.png"),
       projectName: "Tiny Arcade Racers",
@@ -376,7 +453,7 @@ const bigProjects = {
         engine: "Unity",
         platform: "PC (Steam) · Android (Google Play)",
         team: "Solo / Indie",
-        duration: "Oct 2021 – May 2022",
+        duration: "October 2021 – May 2022",
         role: "Solo Developer",
         overview:
           "Tiny Arcade Racers is a top-down 2.5D arcade racing game. Players can compete against AI drivers in the World Tour, race for their best time in Time Trial, or customise their vehicle colours in the in-game garage. Developed and published independently under Dnasok Games for both Windows and Android.",
@@ -412,50 +489,6 @@ const bigProjects = {
       ]
     },
     {
-      slug: "orion-chasers",
-      image: require("./assets/images/projects/orion-chasers/OC_logo.png"),
-      projectName: "Orion Chasers",
-      projectDesc: "Space-themed endless runner where players guide Orion the Astronaut through a sci-fi environment, collecting gems and dodging obstacles for the highest score. Published on Google Play.",
-      detail: {
-        tagline: "Run further. Collect more. Beat your score.",
-        genre: "Endless Runner",
-        engine: "Unity",
-        platform: "Android (Google Play)",
-        team: "Solo / Indie",
-        duration: "Jun 2022 – Sep 2022",
-        role: "Solo Developer",
-        overview:
-          "Orion Chasers is a space-themed endless runner developed and published independently by Dnasok Games. Play as Orion the Astronaut exploring a sci-fi horizon — run as far as possible, collect rare gems across 8 handcrafted layouts, and dodge deadly obstacles to achieve the highest score. Released on Google Play Store for Android on September 11, 2022.",
-        contributions: [
-          "Designed and built the full endless runner loop: 8 distinct layouts each with unique collectables and obstacles, managed by a Layout Manager and Game Flow Manager",
-          "Implemented dual input support via an Input Manager handling both standalone and mobile touch controls",
-          "Built the Player Controller and Camera Manager with smooth movement and responsive feel for mobile",
-          "Integrated player animations and a curved world shader for the signature arc-horizon visual effect",
-          "Developed all game menus: Main Menu, Game, Pause/Options, Results, and Credits panels",
-          "Implemented a Save & Load system for persistent high scores and an Audio Manager for music and SFX",
-          "Integrated Google AdMob interstitial ads and handled the full Google Play publishing pipeline"
-        ],
-        techStack: ["C#", "Unity", "Google AdMob", "Google Play SDK", "Git"],
-        videos: [
-          { label: "Game Trailer", youtubeId: "QQ5hHTTyYzQ" }
-        ],
-        screenshots: [
-          require("./assets/images/projects/orion-chasers/OC_start.png"),
-          require("./assets/images/projects/orion-chasers/OC_screenshot1.png"),
-          require("./assets/images/projects/orion-chasers/OC_screenshot2.png"),
-          require("./assets/images/projects/orion-chasers/OC_screenshot3.png")
-        ],
-        links: [
-          { name: "Game Trailer", url: "https://youtu.be/QQ5hHTTyYzQ" },
-          { name: "Google Play", url: "https://play.google.com/store/apps/details?id=com.DnasokGames.OrionChasers" }
-        ]
-      },
-      footerLink: [
-        { name: "Game Trailer", url: "https://youtu.be/QQ5hHTTyYzQ" },
-        { name: "Google Play", url: "https://play.google.com/store/apps/details?id=com.DnasokGames.OrionChasers" }
-      ]
-    },
-    {
       slug: "betike",
       image: require("./assets/images/projects/betike/betike-logo.png"),
       projectName: "Betike",
@@ -466,7 +499,7 @@ const bigProjects = {
         engine: "Unity",
         platform: "Oculus Quest · PC",
         team: "6-Person Multidisciplinary Academic Team (3 Programmers, 3 Artists)",
-        duration: "Mar 2020 – May 2020",
+        duration: "March 2020 – May 2020",
         role: "Physics, UI, and Graphics Programmer",
         overview:
           "Betike is a Mixed Reality design tool that helps furniture designers and consumers visualize products in real-time 3D spaces before purchase. Users can design room layouts, place and customize furniture, adjust indoor and outdoor lighting, save their work, and switch between Mixed Reality and Virtual Reality experiences.",
@@ -495,39 +528,6 @@ const bigProjects = {
         { name: "Demo Showcase", url: "https://youtu.be/4CqQBswnpzw" }
       ]
     },
-    {
-      slug: "wildsight",
-      image: require("./assets/images/projects/wildsight/wildsight_logo.png"),
-      projectName: "WildSight",
-      projectDesc: "Voice-first companion app for low-vision zoo visitors: point the camera at an animal, ask a question by voice and hear a grounded answer. 1st place at the NexGen Tech Talent Day Hackathon.",
-      detail: {
-        tagline: "Point. Ask. Listen.",
-        genre: "Accessibility / AI Mobile App",
-        engine: "React Native (Expo) + Node.js / Express",
-        platform: "Mobile (iOS / Android)",
-        team: "4-Person Hackathon Team (formed on the day)",
-        duration: "Jul 2026 (90-minute hackathon, extended MVP)",
-        role: "Developer",
-        overview:
-          "Built for the Mandai Wildlife Group challenge at the NexGen Tech Talent Day Hackathon (IMDA, NTUC e2i, AWS). A visitor holds one button while asking a question about the animal in front of the camera, and the app answers aloud using Amazon Bedrock image reasoning and speech transcription, grounded on approved animal facts. Includes an honest offline demo mode, input validation and upload limits.",
-        contributions: [
-          "Built the end-to-end flow: camera capture, voice recording, upload, transcription, image analysis and spoken response",
-          "Grounded answers on approved facts with a strict safety prompt and response-length guard",
-          "Added accessibility features: haptic feedback, spoken status cues and screen-reader support",
-          "Wrote unit and API-boundary tests and security notes for uploads and privacy"
-        ],
-        techStack: ["TypeScript", "React Native", "Expo", "Node.js", "Express", "Amazon Bedrock", "AWS"],
-        videos: [],
-        screenshots: [
-          require("./assets/images/projects/wildsight/wildsight_screenshot1.png"),
-          require("./assets/images/projects/wildsight/wildsight_screenshot2.png"),
-          require("./assets/images/projects/wildsight/wildsight_screenshot3.png"),
-          require("./assets/images/projects/wildsight/wildsight_screenshot4.png")
-        ],
-        links: [{ name: "GitHub Repository", url: "https://github.com/dnasok/WildSight" }]
-      },
-      footerLink: [{ name: "GitHub Repository", url: "https://github.com/dnasok/WildSight" }]
-    }
   ],
   display: true // Set false to hide this section, defaults to true
 };
@@ -542,7 +542,7 @@ const achievementSection = {
   achievementsCards: [
     {
       title: "MongoDB Certified Developer, Associate (C100DEV)",
-      subtitle: "MongoDB · Issued Sept 2026",
+      subtitle: "MongoDB · Issued September 2026",
       image: require("./assets/images/achievements/MongoDB-Certified-Associate-Developer.png"),
       imageAlt: "MongoDB Certified Developer, Associate Badge",
       footerLink: [
@@ -553,21 +553,33 @@ const achievementSection = {
       ]
     },
     {
-      title: "Google Data Analytics Professional Certificate",
-      subtitle: "Google · Issued Sept 2026",
+      title: "Google Professional Certificates",
+      subtitle: "Google · July–September 2026",
       image: require("./assets/images/achievements/google_logo.png"),
       imageAlt: "Google Logo",
       footerLink: [
         {
-          name: "Show Credential",
+          name: "Data Analytics Certificate",
           url: "https://www.coursera.org/account/accomplishments/specialization/ER9JZZ5FBU2Z"
+        },
+        {
+          name: "AI Professional Certificate",
+          url: "https://www.coursera.org/account/accomplishments/specialization/69XF8KAN1OMU"
+        },
+        {
+          name: "IT Support Professional Certificate",
+          url: "https://www.coursera.org/account/accomplishments/specialization/M4EM6MVQQ1XY"
+        },
+        {
+          name: "Agile Essentials",
+          url: "https://www.coursera.org/account/accomplishments/specialization/DN7WC8LI7WKL"
         }
       ]
     },
     {
       title: "Champion – NexGen Tech Talent Day Hackathon",
       subtitle:
-        "IMDA, NTUC's e2i, Amazon Web Services, Mandai Wildlife Group · Issued Jul 2026",
+        "IMDA, NTUC's e2i, Amazon Web Services, Mandai Wildlife Group · Issued July 2026",
       image: require("./assets/images/achievements/nexgen-tech-talent-day-hackathon.png"),
       imageAlt: "NexGen Tech Talent Day Hackathon Logo",
       footerLink: [
@@ -584,26 +596,13 @@ const achievementSection = {
     {
       title: "GitHub Foundations",
       subtitle:
-        "Microsoft · Issued Jul 2026 · Expires Jul 2028",
+        "Microsoft · Issued July 2026 · Expires July 2028",
       image: require("./assets/images/achievements/github-foundations.png"),
       imageAlt: "Microsoft / GitHub Logo",
       footerLink: [
         {
           name: "Show Credential",
           url: "https://learn.microsoft.com/api/credentials/share/en-gb/dnasok/CD49961ECD8CCD46?sharingId=241BB7760858284E"
-        }
-      ]
-    },
-    {
-      title: "Google AI Professional Certificate",
-      subtitle:
-        "Google · Issued Jul 2026",
-      image: require("./assets/images/achievements/google_logo.png"),
-      imageAlt: "Google Logo",
-      footerLink: [
-        {
-          name: "Show Credential",
-          url: "https://www.coursera.org/account/accomplishments/specialization/69XF8KAN1OMU"
         }
       ]
     },
@@ -616,7 +615,7 @@ const achievementSection = {
     },
     {
       title: "Unity Certified Associate: Game Developer",
-      subtitle: "Unity · Issued Mar 2021 · Expired Mar 2024",
+      subtitle: "Unity · Issued March 2021 · Expired March 2024",
       image: require("./assets/images/achievements/unity-certified-associate-game-developer.png"),
       imageAlt: "Unity Logo",
       footerLink: [
