@@ -52,7 +52,7 @@ const skillsSection = {
     emoji("⚙️ Design gameplay systems, physics and engine architecture in C++ and C#, including custom 2D and 3D engines"),
     emoji("👥 Lead multidisciplinary teams of 8 to 15 as technical lead, from architecture to code reviews"),
     emoji("🕹️ Ship complete games independently, from concept to publishing on Steam and Google Play"),
-    emoji("⚡ Prototype AI-powered apps quickly in hackathons using Amazon Bedrock and Google AI Studio")
+    emoji("⚡ Prototype and ship quickly with spec-driven development and AI tooling (Kiro, Amazon Bedrock, Google AI Studio)")
   ],
 
   /* Make Sure to include correct Font Awesome Classname to view your icon https://fontawesome.com/icons?d=gallery */
@@ -87,11 +87,10 @@ const educationInfo = {
       subHeader: "Bachelor of Science with Honours in Computer Science in Interactive Media and Game Development",
       duration: "August 2023 - April 2027",
       // duration: "28 August 2023 - 9 April 2027",
-      desc: "Final-year capstone at DBS Bank on data ingestion and quality engineering. Technical lead of two custom-engine game projects, Ukemochi and Machina.",
-      // descBullets: [
-      //   "Lorem ipsum dolor sit amet, consectetur adipiscing elit",
-      //   "Lorem ipsum dolor sit amet, consectetur adipiscing elit"
-      // ]
+      descBullets: [
+        "Capstone project at DBS Bank on automated data ingestion and quality engineering for regulatory reporting.",
+        "Technical lead of two custom-engine game projects, Ukemochi and Machina."
+      ]
     },
     {
       schoolName: "Nanyang Polytechnic",
@@ -99,6 +98,9 @@ const educationInfo = {
       subHeader: "Diploma in Game Development & Technology",
       duration: "April 2018 - March 2021",
       // duration: "16 April 2018 - 18 March 2021"
+      descBullets: [
+        "Distinction in Business for Digital Media Industry and Principles of Game Design",
+      ]
     },
     {
       schoolName: "Institute of Technical Education",
@@ -215,6 +217,54 @@ const bigProjects = {
   title: "Featured Projects",
   subtitle: "GAME AND SOFTWARE PROJECTS: PERSONAL, ACADEMIC, AND HACKATHON",
   projects: [
+    {
+      slug: "corals-voice",
+      image: require("./assets/images/projects/coral's-voice/CV_logo.png"),
+      projectName: "Coral's Voice",
+      projectDesc: "A calm 2.5D music-puzzle game about bringing a silent reef back to song, built for thatgamejam #02. Sole programmer on a team of three; playable in the browser.",
+      detail: {
+        tagline: "Answer each totem. Wake the reef.",
+        genre: "Puzzle / Story",
+        engine: "Unity 6 (URP)",
+        platform: "Web (WebGL) · Windows",
+        team: "3-Person Game Jam Team (1 Programmer, 1 Artist, 1 Audio Designer)",
+        duration: "Oct 2026 – Nov 2026",
+        role: "Sole Programmer",
+        overview:
+          "A marine scientist follows her mentor's unfinished recording to a reef that has gone silent. Ancient shell totems each hold one note of a forgotten song. Players fire three kinds of notes at the totems, play the restored melody back at a beacon and watch colour and life return across three levels and a finale. Notes stick where they land until recalled, and ammo equals the number of totems, so the puzzle is deciding where to place and reuse each note. Made in the two-week thatgamejam #02 (24 Oct to 8 Nov 2026), which had 500+ entries. It was my first time designing a sound-based puzzle mechanic and my first time using Unity MCP. Code was AI-assisted using Kiro with a Unity MCP integration and a spec-driven workflow; story, art, audio and music are team-made or licensed, and this is disclosed on the game page.",
+        contributions: [
+          "Designed and programmed the sound-based puzzle mechanic through many experimental iterations: note types, sticky and recallable notes, melody evaluation, beacons and melody doors",
+          "Designed and balanced the puzzle mechanics and levels, using Unity MCP to speed up implementation and the integration of art and audio so more time went into design than plumbing",
+          "Kept gameplay rules in plain C# classes covered by 56 automated tests (43 EditMode, 13 PlayMode), with thin MonoBehaviours for input, visuals and audio",
+          "Built the game with spec-driven development (constitution, spec, plan and tasks) using Kiro connected to Unity through MCP",
+          "Implemented the locked 2.5D camera, URP visual effects, a custom audio manager and a field journal that tells the story between levels",
+          "Shipped WebGL and Windows builds with a tagged v1.0.0 release and a documented repository",
+          "Collaborated with the artist and audio designer, whose vocal effect on the note clips became Coral's singing voice"
+        ],
+        techStack: ["C#", "Unity 6", "URP", "Unity Input System", "Unity Test Framework", "Kiro", "Unity MCP", "Git"],
+        videos: [
+          { label: "Gameplay Showcase", youtubeId: "RFWDx18ShRk" }
+        ],
+        screenshots: [
+          require("./assets/images/projects/coral's-voice/CV_start.png"),
+          require("./assets/images/projects/coral's-voice/CV_screenshot1.png"),
+          require("./assets/images/projects/coral's-voice/CV_screenshot2.png"),
+          require("./assets/images/projects/coral's-voice/CV_screenshot3.png"),
+          require("./assets/images/projects/coral's-voice/CV_screenshot4.png"),
+          require("./assets/images/projects/coral's-voice/CV_screenshot5.png"),
+        ],
+        links: [
+          { name: "Play on itch.io", url: "https://dnasok.itch.io/corals-voice" },
+          { name: "GitHub Repository", url: "https://github.com/dnasok/Corals-Voice" },
+          { name: "Gameplay Showcase", url: "https://youtu.be/RFWDx18ShRk" }
+        ]
+      },
+      footerLink: [
+        { name: "Play on itch.io", url: "https://dnasok.itch.io/corals-voice" },
+        { name: "GitHub Repository", url: "https://github.com/dnasok/Corals-Voice" },
+        { name: "Gameplay Showcase", url: "https://youtu.be/RFWDx18ShRk" }
+      ]
+    },
     {
       slug: "machina",
       image: require("./assets/images/projects/machina/machina_logo.png"),
