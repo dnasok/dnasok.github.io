@@ -1,13 +1,19 @@
 {
   "files": {
     "main.css": "/static/css/main.14d50e8e.css",
-    "main.js": "/static/js/main.bafeedac.js",
+    "main.js": "/static/js/main.f7e96b25.js",
     "static/css/487.1eb05f47.chunk.css": "/static/css/487.1eb05f47.chunk.css",
     "static/js/487.f21af58c.chunk.js": "/static/js/487.f21af58c.chunk.js",
     "static/css/990.5fc27a67.chunk.css": "/static/css/990.5fc27a67.chunk.css",
     "static/js/990.bbbf5743.chunk.js": "/static/js/990.bbbf5743.chunk.js",
     "static/media/wildsight_screenshot2.png": "/static/media/wildsight_screenshot2.8ed2d5779aa3764d3744.png",
+    "static/media/CV_screenshot2.png": "/static/media/CV_screenshot2.ae997cb8a7c1a66f9a5d.png",
+    "static/media/CV_screenshot5.png": "/static/media/CV_screenshot5.f5c7f01d32e275df2358.png",
+    "static/media/CV_screenshot1.png": "/static/media/CV_screenshot1.2270397c90398df5b893.png",
+    "static/media/CV_screenshot3.png": "/static/media/CV_screenshot3.c5d98708220b59e1b3f4.png",
+    "static/media/CV_start.png": "/static/media/CV_start.1b4bf94e46bf63f57388.png",
     "static/media/wildsight_screenshot4.png": "/static/media/wildsight_screenshot4.3c557c0a9595dba6e05c.png",
+    "static/media/CV_screenshot4.png": "/static/media/CV_screenshot4.710320eabe4b7e4a65d6.png",
     "static/media/wildsight_screenshot3.png": "/static/media/wildsight_screenshot3.f781a32b7807e4ace3b9.png",
     "static/media/betike_start.png": "/static/media/betike_start.94f862aeb590d602e68b.png",
     "static/media/TAR_screenshot1.png": "/static/media/TAR_screenshot1.fb1b89a89433c3193734.png",
@@ -31,6 +37,7 @@
     "static/media/ukemochi_screenshot1.png": "/static/media/ukemochi_screenshot1.8688cfb51357fbe903a5.png",
     "static/media/Montserrat-Regular.ttf": "/static/media/Montserrat-Regular.3cd786652b8a2e9d41f2.ttf",
     "static/media/betike_screenshot1.png": "/static/media/betike_screenshot1.90f1292c13577cacc843.png",
+    "static/media/CV_logo.png": "/static/media/CV_logo.61ea175a9ee3a6e2382f.png",
     "static/media/betike_screenshot2.png": "/static/media/betike_screenshot2.fc9d8d153493836e1f96.png",
     "static/media/OC_logo.png": "/static/media/OC_logo.55a7a53a41adfd39208a.png",
     "static/media/spf_logo.jpg": "/static/media/spf_logo.7a58cdb7c3d8b6e4b586.jpg",
@@ -55,7 +62,7 @@
     "index.html": "/index.html",
     "static/media/talksCardBack.svg": "/static/media/talksCardBack.73ed1545d58273ba64b0.svg",
     "main.14d50e8e.css.map": "/static/css/main.14d50e8e.css.map",
-    "main.bafeedac.js.map": "/static/js/main.bafeedac.js.map",
+    "main.f7e96b25.js.map": "/static/js/main.f7e96b25.js.map",
     "487.1eb05f47.chunk.css.map": "/static/css/487.1eb05f47.chunk.css.map",
     "487.f21af58c.chunk.js.map": "/static/js/487.f21af58c.chunk.js.map",
     "990.5fc27a67.chunk.css.map": "/static/css/990.5fc27a67.chunk.css.map",
@@ -63,6 +70,6 @@
   },
   "entrypoints": [
     "static/css/main.14d50e8e.css",
-    "static/js/main.bafeedac.js"
+    "static/js/main.f7e96b25.js"
   ]
 }
